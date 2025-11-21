@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_inicio"
+        android:title="Inicio"
+         />
+
+    <item
+        android:id="@+id/nav_tutores"
+        android:title="Tutores"
+         />
+
+    <item
+        android:id="@+id/nav_tutorados"
+        android:title="Tutorados"
+         />
+
+    <item
+        android:id="@+id/nav_horarios"
+        android:title="Horarios"
+         />
+
+    <item
+        android:id="@+id/nav_constancias"
+        android:title="Constancias"
+         />
+
+</menu>
